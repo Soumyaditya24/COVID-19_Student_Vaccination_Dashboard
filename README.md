@@ -58,6 +58,6 @@ Clone or download this repo.
 
 Open COVID19_Vaccination_Dashboard.pbix in Power BI Desktop.
 
-If prompted, update the dataset path to dataset_students_5000.csv.
+If prompted, update the dataset path to covid_vaccination_status.csv.
 
 Refresh to load visuals and interact with slicers.
